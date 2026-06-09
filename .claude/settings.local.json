@@ -3,7 +3,8 @@
     "allow": [
       "PowerShell(git config *)",
       "PowerShell(git *)",
-      "PowerShell(Get-Content *)"
+      "PowerShell(Get-Content *)",
+      "PowerShell(gh repo *)"
     ]
   }
 }
