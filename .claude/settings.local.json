@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(git config *)",
+      "PowerShell(git *)",
+      "PowerShell(Get-Content *)"
+    ]
+  }
+}
